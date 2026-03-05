@@ -16,3 +16,11 @@ Follow these steps to get Go-RomM-Sync configured and start playing your games.
 2. **Download**: On a game's page, select **Download to Library**. The ROM will be downloaded and organized into your local library automatically.
 3. **Launch**: Once downloaded, the "Download" button will change to **Play**. Press it to launch the game directly via RetroArch!
 4. **Sync**: Press **Sync** (or 'R' on keyboard) on the main screen anytime to refresh your library and catch new additions from your RomM server.
+
+## BIOS & Firmware Management
+
+Some platforms (like **Sega CD**, **PlayStation 1**, and **3DO**) require BIOS or firmware files to run. Go-RomM-Sync makes this easy to manage:
+
+1. **Automatic Discovery**: The app automatically identifies required BIOS files for each platform based on their MD5 hash in RomM.
+2. **Firmware Selection**: On the game page, you will see a **Platform Firmware** section. 
+3. **Download**: Click on the firmware name (or "No firmware selected") to open the BIOS picker. Select the appropriate BIOS, and the app will download and place it in the correct RetroArch directory for you.

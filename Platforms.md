@@ -53,6 +53,7 @@ Go-RomM-Sync uses RetroArch (Libretro) cores to launch games. Below is a compreh
 | **PlayStation Port.**| `ppsspp_libretro` | .iso, .cso | ✅ | ✅ | ✅ | ✅ | ✅ | ⚠️ | ❌ |
 | **Pokémon Mini** | `pokemini_libretro` | .min | ✅ | ✅ | ✅ | ✅ | ✅ | ⚠️ | ✅ |
 | **Sega 32X** | `picodrive_libretro`| .32x | ✅ | ✅ | ✅ | ✅ | ✅ | ⚠️ | ✅ |
+| **Sega CD** | `genesis_plus_gx_libretro` | .cue, .chd, .iso | ✅ | ✅ | ✅ | ✅ | ✅ | ✅  | ✅ |
 | **Sega Game Gear** | `genesis_plus_gx_libretro` | .gg | ✅ | ✅ | ✅ | ✅ | ✅ | ⚠️ | ❌ |
 | **Sega Genesis** | `genesis_plus_gx_libretro` | .md, .smd, .gen, .msu | ✅ | ✅ | ✅ | ✅ | ✅ | ⚠️ | ✅ |
 | | `picodrive_libretro` | .md, .smd, .gen, .msu | ✅ | ✅ | ✅ | ✅ | ✅ | ⚠️ | ✅ |
