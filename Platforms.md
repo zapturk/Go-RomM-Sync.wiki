@@ -48,8 +48,7 @@ Go-RomM-Sync uses RetroArch (Libretro) cores to launch games. Below is a compreh
 | **PlayStation 1** | `pcsx_rearmed_libretro` | .iso, .cue, .chd, .bin | ✅ | ✅ | ✅ | ✅ | ✅ | ⚠️ | ✅ |
 | | `beetle_psx_libretro` | .iso, .cue, .chd, .bin | ✅ | ✅ | ✅ | ❌ | ✅ | ⚠️ | ✅ |
 | **PlayStation 2** | `play_libretro` | .iso, .chd | ✅ | ✅ | ✅ | ✅ | ✅ | ⚠️ | ❌ |
-| | `pcsx2_libretro` | .iso, .chd | ✅ | ✅ | ✅ | ❌ | ✅ | ⚠️ | ❌ |
-| | `lrps2_libretro` | .iso, .chd | ✅ | ✅ | ✅ | ❌ | ✅ | ⚠️ | ❌ |
+| | `pcsx2_libretro` | .iso, .chd | ✅ | ✅ | ✅ | ❌ | ✅ | ✅  | ✅  |
 | **PlayStation Port.**| `ppsspp_libretro` | .iso, .cso | ✅ | ✅ | ✅ | ✅ | ✅ | ⚠️ | ❌ |
 | **Pokémon Mini** | `pokemini_libretro` | .min | ✅ | ✅ | ✅ | ✅ | ✅ | ⚠️ | ✅ |
 | **Sega 32X** | `picodrive_libretro`| .32x | ✅ | ✅ | ✅ | ✅ | ✅ | ⚠️ | ✅ |
