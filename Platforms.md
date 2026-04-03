@@ -36,6 +36,8 @@ Go-RomM-Sync uses RetroArch (Libretro) cores to launch games. Below is a compreh
 | | `vba_next_libretro` | .gba | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | **Nintendo DS / DSi**| `melonds_libretro` | .nds, .dsi | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | | `desmume_libretro` | .nds, .dsi | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| | `melondsds_libretro` | .nds, .dsi | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| | `noods_libretro` | .nds, .dsi | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | **Nintendo 3DS** | `azahar_libretro` | .3ds, .3dsx, .elf, .axf, .cci, .cxi, .app | ✅ | ✅ | ✅ | ✅ | ❌ | ⚠️ | ✅ |
 | | `citra_libretro` | .3ds, .3dsx, .elf, .axf, .cci, .cxi, .app | ✅ | ❌ | ✅ | ❌ | ❌ | ⚠️ | ✅ |
 | **Nintendo GameCube**| `dolphin_libretro` | .gcm, .gcz, .rvz, .iso | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
