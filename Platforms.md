@@ -9,6 +9,8 @@ Go-RomM-Sync uses RetroArch (Libretro) cores to launch games. Below is a compreh
 | **3DO** | `opera_libretro` | .iso, .chd | ✅ | ✅ | ✅ | ✅ | ✅ | ⚠️ | ❌ |
 | **Amstrad CPC** | `caprice32_libretro` | .dsk, .sna | ✅ | ✅ | ✅ | ✅ | ✅ | ⚠️ | ❌ |
 | **Apple II** | `apple2enh_libretro` | .do, .dsk | ✅ | ✅ | ✅ | ✅ | ✅ | ⚠️ | ❌ |
+| **Arduboy** | `ardens_libretro` | .hex, .arduboy | ✅ | ✅ | ✅ | ✅ | ❌ | ⚠️ | ❌ |
+| | `arduous_libretro` | .hex | ✅ | ✅ | ✅ | ✅ | ❌ | ⚠️ | ❌ |
 | **Arcade** | `fbneo_libretro` | .zip, .7z | ✅ | ✅ | ✅ | ✅ | ✅ | ⚠️ | ❌ |
 | | `mame2003_plus_libretro` | .zip, .7z | ✅ | ✅ | ✅ | ✅ | ✅ | ⚠️ | ❌ |
 | **Atari 2600** | `stella_libretro` | .a26 | ✅ | ✅ | ✅ | ✅ | ✅ | ⚠️ | ❌ |
